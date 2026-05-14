@@ -1,0 +1,567 @@
+:root{
+    --primary-color: #8EAEC4;
+    --secondary-color: #e3f2ff;
+    --background-color: #ffffff92;
+    --text-color: #A1C4E0;
+}
+
+.playpen-sans {
+  font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 200;
+}
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.meie-script-regular {
+  font-family: "Meie Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rubik-wet-paint-regular {
+  font-family: "Rubik Wet Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero{
+    position: relative;
+    background-color: var(--secondary-color);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-text{
+    color: var(--background-color);
+    font-size: 25rem;
+    letter-spacing: 2rem;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 70%;
+    left: 50%;
+    animation-name: fadeIn;
+    animation-duration: 2.2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes fadeIn{
+    0%{
+        left: 0;
+    }
+
+    100%{
+        left: 50%;
+    }
+}
+
+.title{
+    position: absolute;
+    letter-spacing: 0.5rem;
+    font-size: 7rem;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+
+    animation: dropBounce 2.2s cubic-bezier(.24,.58,.25,.58) forwards;
+}
+
+@keyframes dropBounce{
+    0%{
+        top: -20%;
+    }
+
+    60%{
+        top: 24%;
+    }
+
+    80%{
+        top: 18%;
+    }
+
+    100%{
+        top: 20%;
+    }
+}
+
+.hero-img{
+    position: absolute;
+    top: 62%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    align-items: center;
+    z-index: 1;
+}
+
+.hero-img img{
+    width:80%;
+    height: auto;
+    animation: zoomInSexy 1.5s ease-out forwards;
+    transform: scale(0.95);
+}
+
+@keyframes zoomInSexy{
+    0%{
+        transform: scale(0.0);
+        opacity: 0.7;
+    }
+    60%{
+        transform: scale(1.02);
+        opacity: 0.95;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.socials{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem;
+    min-width: 0;
+    position: absolute;
+    bottom: 0;
+}
+
+.socials-icon{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: flex-end;
+    min-width: 0;
+    z-index: 1;
+}
+
+.socials-icon i{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.4rem;
+    color: #ffffff;
+    background-color: #33373a;
+    border-radius: 20%;
+    padding: 0;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.socials-icon i:hover{
+    transform: translateY(-2px);
+    background-color: #4b5155;
+}
+
+.deg{
+    position: absolute;
+    top: 8%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    color: var(--text-color);
+    z-index: 1;
+    animation: dropBounceDeg 2.2s cubic-bezier(.24,.58,.25,.58) forwards;
+}
+@keyframes dropBounceDeg{
+    0%{
+        top: -8%;
+    }
+
+    60%{
+        top: 13%;
+    }
+
+    80%{
+        top: 7%;
+    }
+
+    100%{
+        top: 8%;
+    }
+}
+
+.projects{
+    background-color: var(--secondary-color);
+    height: 100vh;
+}
+
+.headers{
+    text-align: center;
+    font-size: 5rem;
+    color: var(--text-color);
+}
+
+.project-cards{
+    width: 100%;
+    height: auto;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.project-card{
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 5px solid var(--text-color);
+}
+
+.project-card .project-image{
+    width: 30%;
+    height: 200px;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.project-card .project-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.project-title{
+    width: 30%;
+    font-size: 3rem;
+    color: var(--text-color);
+}
+
+.project-description{
+    width: 70%;
+    font-size: 1.7rem;
+    line-height: 35px;
+    text-align: justify;
+}
+
+.project-description::first-letter{
+font-size: 2.5rem;
+font-weight: bold;
+}
+
+.about{
+    background-color: var(--secondary-color);
+    height: 100vh;
+    display: flex;
+    position: relative;
+}
+
+.about .bg-text{
+    z-index: 0;
+}
+
+.about .headers{
+    align-self: flex-start;
+    margin-left: 4rem;
+    letter-spacing: 0.5rem;
+}
+
+.about-description{
+    width: 40%;
+    font-size: 2.7rem;
+    line-height: 35px;
+    text-align: justify;
+    margin-left: 4rem;
+}
+
+.about .qoute{
+    position: relative;
+    display: flex;
+    flex:1;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.qoute .qoute-img{
+    position: absolute;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    right: -7rem;
+    bottom: 0rem;
+    width: 75%;
+}
+
+.qoute .qoute-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.about-card{
+    flex: 1;
+    margin-left: 4rem;
+    position:relative;
+    z-index: 1;
+}
+
+.about-card .card-caption{
+    margin-top: 5rem;
+    font-size: 3.7rem;
+    line-height: 2px;
+    text-align: justify;
+}
+
+.about-card .card-title{
+    font-size: 7.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    letter-spacing: 0.5rem;
+    text-align: Justify;
+}
+
+.about-card .card-description{
+    font-size: 1.7rem;
+    line-height: 35px;
+    text-align: justify;
+    width: 80%;
+}
+
+.about-card .card-description::first-letter{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.about-card .card-description p{
+    margin-top: 1rem;
+}
+
+.content{
+    background-color: var(--secondary-color);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+
+.content .vdo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: calc(100% - 4rem);
+}
+
+.content .vdo .video-card {
+  position: relative;
+  width: calc((100% - 3rem) / 4);
+  min-width: 200px;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #000;
+}
+
+.content .vdo .video-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.content .vdo .video-card .video-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+}
+
+.content .vdo .video-card .video-overlay i {
+  font-size: 3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 3rem;
+  border-radius: 100%;
+}
+
+.content .vdo .video-card.playing .video-overlay {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.contact{
+    background-color: var(--secondary-color);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    position: relative;
+}
+
+.contact-from{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    position: relative;
+}
+
+.contact-from .text {
+    position: absolute;
+    top: -7%;
+    left: 7%;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    pointer-events: none;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.contact-from .text p {
+    font-size: 2.5rem;
+    letter-spacing: 0.5rem;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.contact-from form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 50%;
+}
+
+.contact-from form input, .contact-from form textarea, .contact-from form select{
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--background-color);
+    font-size: 1rem;
+    
+}
+
+.contact-from from input::placeholder, .contact-from form textarea::placeholder{
+    color: #33373a;
+}
+
+.contact-from from input:focus, .contact-from form textarea:focus, .contact-from form select:focus{
+    border: 2px solid var(--primary-color);
+}
+
+.contact-from from input:focus::placeholder, .contact-from form textarea:focus::placeholder{
+    color: transparent;
+}
+.contact-from form button{
+    width: 30%;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.contact-from form button:hover{
+    background-color: #6b8abf;
+}
+
+.contact-info{
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-info .img{
+    width: 100%;
+    align-items: center;
+    z-index: 1;
+}
+
+.contact-info .img img{
+    width: 127%;
+    object-fit: cover;
+    display: block;
+}
+
+.contact-info .contact-socials{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    z-index: 1;
+}
+
+.contact-info .contact-socials i{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.4rem;
+    color: #ffffff;
+    background-color: #33373a;
+    border-radius: 20%;
+    padding: 0;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.footer{
+    background-color: #8EAEC4;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.contact-info .contact-socials i:hover{
+    transform: translateY(-2px);
+    background-color: #4b5155;
+}
+
